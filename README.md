@@ -1,5 +1,6 @@
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=bitteracid)
-![MasterHead](https://i.pinimg.com/originals/a3/d0/4f/a3d04f0e06301cf5c4fd49b49ddbf405.gif)
+![MasterHead](<img width="540" height="233" alt="image" src="https://github.com/user-attachments/assets/24340060-9916-4289-9738-fba047dc2faf" />
+)
 
 <!--
 **bitteracid/bitteracid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
